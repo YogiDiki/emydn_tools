@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f0f0f0;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            width: 1200px;
+            height: 500px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #A3001B 0%, #8B0015 100%);
+            color: white;
+            padding: 80px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+        }
+        .left-content {
+            flex: 1;
+            padding-right: 40px;
+        }
+        .banner-title {
+            font-size: 64px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+        .banner-subtitle {
+            font-size: 28px;
+            margin-bottom: 35px;
+            opacity: 0.9;
+        }
+        .banner-description {
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        .cta-button {
+            background: white;
+            color: #A3001B;
+            padding: 18px 50px;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        .right-content {
+            flex: 1;
+            text-align: center;
+        }
+        .feature-box {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        .feature-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .feature-text {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-content">
+            <h1 class="banner-title" data-field="banner-title">LANDING PAGE TITLE</h1>
+            <p class="banner-subtitle" data-field="banner-subtitle">Subtitle Landing Page</p>
+            <p class="banner-description" data-field="banner-description">Deskripsi landing page</p>
+            <div class="cta-button" data-field="cta-text">GET STARTED</div>
+        </div>
+        <div class="right-content">
+            <div class="feature-box">
+                <h3 class="feature-title" data-field="feature-1-title">Feature 1</h3>
+                <p class="feature-text" data-field="feature-1-text">Feature description</p>
+            </div>
+            <div class="feature-box">
+                <h3 class="feature-title" data-field="feature-2-title">Feature 2</h3>
+                <p class="feature-text" data-field="feature-2-text">Feature description</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

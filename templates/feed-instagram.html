@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #fafafa;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border: 1px solid #dbdbdb;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #dbdbdb;
+        }
+        .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #A3001B;
+            margin-right: 12px;
+        }
+        .username {
+            font-weight: bold;
+            color: #262626;
+        }
+        .image-area {
+            width: 100%;
+            height: 600px;
+            background: linear-gradient(135deg, #A3001B 0%, #8B0015 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+        }
+        .content {
+            padding: 15px;
+        }
+        .likes {
+            font-weight: bold;
+            color: #262626;
+            margin-bottom: 10px;
+        }
+        .caption {
+            color: #262626;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+        .hashtags {
+            color: #00376b;
+        }
+        .comments {
+            color: #8e8e8e;
+            margin-top: 10px;
+        }
+        .time {
+            color: #8e8e8e;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="avatar"></div>
+            <span class="username" data-field="username">@username</span>
+        </div>
+        <div class="image-area" data-field="image-caption">GAMBAR</div>
+        <div class="content">
+            <p class="likes" data-field="likes">1,234 likes</p>
+            <p class="caption">
+                <span class="username" data-field="caption-username">@username</span>
+                <span data-field="caption">Caption post Instagram</span>
+            </p>
+            <p class="hashtags" data-field="hashtags">#hashtag1 #hashtag2</p>
+            <p class="comments" data-field="comments">View all comments</p>
+            <p class="time" data-field="time">2 HOURS AGO</p>
+        </div>
+    </div>
+</body>
+</html>
+

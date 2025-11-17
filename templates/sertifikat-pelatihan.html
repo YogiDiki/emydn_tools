@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: #e8e8e8;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+            padding: 100px;
+            box-shadow: 0 8px 40px rgba(0,0,0,0.15);
+            border: 15px double #A3001B;
+            text-align: center;
+        }
+        .logo-area {
+            margin-bottom: 40px;
+        }
+        .logo-text {
+            font-size: 32px;
+            color: #A3001B;
+            font-weight: bold;
+        }
+        .header {
+            font-size: 36px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+        }
+        .certificate-body {
+            font-size: 22px;
+            color: #333;
+            line-height: 2;
+            margin: 40px 0;
+        }
+        .recipient {
+            font-size: 48px;
+            color: #A3001B;
+            font-weight: bold;
+            margin: 50px 0;
+            font-style: italic;
+        }
+        .course {
+            font-size: 28px;
+            color: #666;
+            margin: 30px 0;
+        }
+        .footer {
+            margin-top: 80px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .footer-box {
+            text-align: center;
+        }
+        .footer-line {
+            border-top: 2px solid #333;
+            width: 250px;
+            margin: 50px auto 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-area">
+            <p class="logo-text" data-field="organization">Nama Organisasi</p>
+        </div>
+        <h1 class="header" data-field="certificate-title">Sertifikat Pelatihan</h1>
+        <p class="certificate-body" data-field="certificate-text">Telah menyelesaikan pelatihan</p>
+        <div class="recipient" data-field="recipient-name">Nama Peserta</div>
+        <p class="course" data-field="course-name">Nama Kursus/Pelatihan</p>
+        <p class="certificate-body" data-field="certificate-date">Tanggal</p>
+        <div class="footer">
+            <div class="footer-box">
+                <div class="footer-line"></div>
+                <p data-field="trainer">Instruktur</p>
+            </div>
+            <div class="footer-box">
+                <div class="footer-line"></div>
+                <p data-field="director">Direktur</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

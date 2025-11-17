@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .title {
+            font-size: 36px;
+            color: #A3001B;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+        .couple {
+            font-size: 28px;
+            color: #333;
+            margin: 20px 0;
+        }
+        .date {
+            font-size: 20px;
+            color: #666;
+            margin: 30px 0;
+        }
+        .venue {
+            font-size: 18px;
+            color: #555;
+            margin: 20px 0;
+        }
+        .note {
+            font-size: 16px;
+            color: #777;
+            margin-top: 40px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title" data-field="title">Undangan Pernikahan</h1>
+        <p class="couple" data-field="bride-name">Nama Pengantin Wanita</p>
+        <p style="font-size: 24px; color: #A3001B;">&</p>
+        <p class="couple" data-field="groom-name">Nama Pengantin Pria</p>
+        <p class="date" data-field="wedding-date">Tanggal Pernikahan</p>
+        <p class="venue" data-field="venue">Tempat Acara</p>
+        <p class="venue" data-field="address">Alamat Lengkap</p>
+        <p class="note" data-field="note">Catatan Khusus</p>
+    </div>
+</body>
+</html>
+

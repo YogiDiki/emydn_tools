@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Helvetica', sans-serif;
+            background: #f0f0f0;
+            padding: 30px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1200px;
+            height: 675px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-sizing: border-box;
+            display: flex;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        .left {
+            flex: 1;
+            border-right: 3px solid #A3001B;
+            padding-right: 40px;
+        }
+        .right {
+            flex: 1;
+            padding-left: 40px;
+        }
+        .company-name {
+            font-size: 48px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .tagline {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        .section {
+            margin: 30px 0;
+        }
+        .section-title {
+            font-size: 24px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .section-content {
+            font-size: 18px;
+            color: #333;
+            line-height: 1.6;
+        }
+        .logo-area {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .logo-text {
+            font-size: 36px;
+            color: #A3001B;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <div class="logo-area">
+                <p class="logo-text" data-field="company-logo">LOGO</p>
+            </div>
+            <h1 class="company-name" data-field="company-name">Company Name</h1>
+            <p class="tagline" data-field="company-tagline">Company Tagline</p>
+            <div class="section">
+                <h2 class="section-title">Tentang Kami</h2>
+                <p class="section-content" data-field="about">Tentang perusahaan</p>
+            </div>
+        </div>
+        <div class="right">
+            <div class="section">
+                <h2 class="section-title">Visi</h2>
+                <p class="section-content" data-field="vision">Visi perusahaan</p>
+            </div>
+            <div class="section">
+                <h2 class="section-title">Misi</h2>
+                <p class="section-content" data-field="mission">Misi perusahaan</p>
+            </div>
+            <div class="section">
+                <h2 class="section-title">Kontak</h2>
+                <p class="section-content" data-field="contact">Informasi kontak</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

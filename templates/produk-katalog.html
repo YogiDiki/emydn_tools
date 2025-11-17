@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f0f0f0;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #A3001B;
+            padding-bottom: 20px;
+        }
+        .catalog-title {
+            font-size: 36px;
+            color: #A3001B;
+            font-weight: bold;
+        }
+        .product-card {
+            display: flex;
+            margin: 30px 0;
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+        }
+        .product-image {
+            width: 200px;
+            height: 200px;
+            background: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 30px;
+            border: 2px solid #A3001B;
+        }
+        .product-details {
+            flex: 1;
+        }
+        .product-name {
+            font-size: 28px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .product-description {
+            font-size: 16px;
+            color: #666;
+            margin: 15px 0;
+            line-height: 1.6;
+        }
+        .product-price {
+            font-size: 32px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="catalog-title" data-field="catalog-title">KATALOG PRODUK</h1>
+        </div>
+        <div class="product-card">
+            <div class="product-image">
+                <span data-field="product-image">GAMBAR</span>
+            </div>
+            <div class="product-details">
+                <h2 class="product-name" data-field="product-name">Nama Produk</h2>
+                <p class="product-description" data-field="product-description">Deskripsi produk</p>
+                <div class="product-price" data-field="product-price">Rp 0</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

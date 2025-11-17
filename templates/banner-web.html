@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f0f0f0;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            width: 1200px;
+            height: 300px;
+            margin: 0 auto;
+            background: white;
+            padding: 0;
+            box-sizing: border-box;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        .banner-bg {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #A3001B 0%, #8B0015 100%);
+            position: absolute;
+        }
+        .content {
+            position: relative;
+            z-index: 2;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            padding: 0 80px;
+            color: white;
+        }
+        .text-content {
+            flex: 1;
+        }
+        .banner-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .banner-subtitle {
+            font-size: 24px;
+            opacity: 0.9;
+        }
+        .cta-button {
+            background: white;
+            color: #A3001B;
+            padding: 15px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="banner-bg"></div>
+        <div class="content">
+            <div class="text-content">
+                <h1 class="banner-title" data-field="banner-title">BANNER TITLE</h1>
+                <p class="banner-subtitle" data-field="banner-subtitle">Banner Subtitle</p>
+                <div class="cta-button" data-field="cta-text">CLICK HERE</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: #e8e8e8;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            height: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 80px;
+            box-sizing: border-box;
+            box-shadow: 0 8px 40px rgba(0,0,0,0.2);
+            border: 15px solid #A3001B;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .magazine-title {
+            font-size: 72px;
+            color: #A3001B;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+        .cover-story {
+            text-align: center;
+        }
+        .story-title {
+            font-size: 48px;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 30px;
+            line-height: 1.3;
+        }
+        .story-subtitle {
+            font-size: 28px;
+            color: #666;
+            margin-bottom: 50px;
+            font-style: italic;
+        }
+        .issue-info {
+            text-align: center;
+            margin-top: auto;
+        }
+        .issue-date {
+            font-size: 24px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .issue-number {
+            font-size: 18px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="magazine-title" data-field="magazine-title">MAGAZINE</h1>
+        <div class="cover-story">
+            <h2 class="story-title" data-field="cover-story-title">Cover Story Title</h2>
+            <p class="story-subtitle" data-field="cover-story-subtitle">Cover Story Subtitle</p>
+        </div>
+        <div class="issue-info">
+            <p class="issue-date" data-field="issue-date">Issue Date</p>
+            <p class="issue-number" data-field="issue-number">Issue #001</p>
+        </div>
+    </div>
+</body>
+</html>
+

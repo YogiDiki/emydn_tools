@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #000;
+            padding: 0;
+            margin: 0;
+        }
+        .container {
+            width: 400px;
+            height: 700px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #A3001B 0%, #8B0015 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .header {
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            color: white;
+            position: relative;
+            z-index: 2;
+        }
+        .avatar {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: white;
+            margin-right: 10px;
+            border: 2px solid white;
+        }
+        .username {
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            z-index: 2;
+            width: 80%;
+        }
+        .story-title {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .story-text {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+        .footer {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 14px;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="avatar"></div>
+            <span class="username" data-field="username">@username</span>
+        </div>
+        <div class="content">
+            <h1 class="story-title" data-field="story-title">STORY TITLE</h1>
+            <p class="story-text" data-field="story-text">Story content text</p>
+        </div>
+        <div class="footer" data-field="story-footer">Swipe up</div>
+    </div>
+</body>
+</html>
+

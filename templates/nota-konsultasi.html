@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f5f5f5;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            border-bottom: 3px solid #A3001B;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .consultation-title {
+            font-size: 32px;
+            color: #A3001B;
+            font-weight: bold;
+        }
+        .consultation-number {
+            font-size: 14px;
+            color: #666;
+            margin-top: 10px;
+        }
+        .client-info {
+            background: #f9f9f9;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #A3001B;
+        }
+        .info-label {
+            font-size: 12px;
+            color: #999;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+        .info-value {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .consultation-details {
+            margin: 30px 0;
+        }
+        .detail-section {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 5px;
+        }
+        .detail-label {
+            font-size: 14px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .detail-value {
+            font-size: 16px;
+            color: #333;
+            line-height: 1.6;
+        }
+        .total-box {
+            background: #f9f9f9;
+            padding: 20px;
+            text-align: right;
+            margin-top: 30px;
+            border-top: 2px solid #A3001B;
+        }
+        .total-label {
+            font-size: 18px;
+            color: #666;
+        }
+        .total-value {
+            font-size: 28px;
+            color: #A3001B;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="consultation-title" data-field="consultation-title">NOTA KONSULTASI</h1>
+            <p class="consultation-number" data-field="consultation-number">No. Nota: 001</p>
+        </div>
+        <div class="client-info">
+            <p class="info-label">Klien</p>
+            <p class="info-value" data-field="client-name">Nama Klien</p>
+            <p class="info-label">Tanggal Konsultasi</p>
+            <p class="info-value" data-field="consultation-date">Tanggal</p>
+        </div>
+        <div class="consultation-details">
+            <div class="detail-section">
+                <p class="detail-label">Topik Konsultasi</p>
+                <p class="detail-value" data-field="consultation-topic">Topik konsultasi</p>
+            </div>
+            <div class="detail-section">
+                <p class="detail-label">Durasi</p>
+                <p class="detail-value" data-field="consultation-duration">Durasi</p>
+            </div>
+            <div class="detail-section">
+                <p class="detail-label">Konsultan</p>
+                <p class="detail-value" data-field="consultant-name">Nama Konsultan</p>
+            </div>
+        </div>
+        <div class="total-box">
+            <p class="total-label">Total Pembayaran</p>
+            <p class="total-value" data-field="total-amount">Rp 0</p>
+        </div>
+    </div>
+</body>
+</html>
+

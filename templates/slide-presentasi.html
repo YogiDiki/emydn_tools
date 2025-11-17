@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #1a1a1a;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1200px;
+            height: 675px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #A3001B 0%, #8B0015 100%);
+            color: white;
+            padding: 80px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+        }
+        .slide-number {
+            font-size: 14px;
+            opacity: 0.7;
+            margin-bottom: 20px;
+        }
+        .title {
+            font-size: 64px;
+            font-weight: bold;
+            margin-bottom: 40px;
+            line-height: 1.2;
+        }
+        .subtitle {
+            font-size: 32px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        .content {
+            font-size: 24px;
+            line-height: 1.6;
+            margin-top: 40px;
+        }
+        .footer {
+            margin-top: auto;
+            font-size: 18px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="slide-number" data-field="slide-number">Slide 1</p>
+        <h1 class="title" data-field="slide-title">Judul Presentasi</h1>
+        <p class="subtitle" data-field="slide-subtitle">Subtitle Presentasi</p>
+        <p class="content" data-field="slide-content">Konten presentasi</p>
+        <p class="footer" data-field="slide-footer">Footer</p>
+    </div>
+</body>
+</html>
+

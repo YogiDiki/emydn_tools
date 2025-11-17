@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f0f0f0;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            border-bottom: 3px solid #A3001B;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .name {
+            font-size: 36px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .title {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .contact {
+            font-size: 14px;
+            color: #888;
+        }
+        .section {
+            margin: 30px 0;
+        }
+        .section-title {
+            font-size: 24px;
+            color: #A3001B;
+            border-bottom: 2px solid #A3001B;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .section-content {
+            font-size: 16px;
+            color: #333;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="name" data-field="full-name">Nama Lengkap</h1>
+            <p class="title" data-field="job-title">Job Title</p>
+            <p class="contact" data-field="email">Email</p>
+            <p class="contact" data-field="phone">Phone</p>
+            <p class="contact" data-field="address">Address</p>
+        </div>
+        <div class="section">
+            <h2 class="section-title">Profil</h2>
+            <p class="section-content" data-field="profile">Deskripsi profil profesional</p>
+        </div>
+        <div class="section">
+            <h2 class="section-title">Pengalaman</h2>
+            <p class="section-content" data-field="experience">Pengalaman kerja</p>
+        </div>
+        <div class="section">
+            <h2 class="section-title">Pendidikan</h2>
+            <p class="section-content" data-field="education">Riwayat pendidikan</p>
+        </div>
+        <div class="section">
+            <h2 class="section-title">Keahlian</h2>
+            <p class="section-content" data-field="skills">Daftar keahlian</p>
+        </div>
+    </div>
+</body>
+</html>
+

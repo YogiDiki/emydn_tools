@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Impact', sans-serif;
+            background: #000;
+            padding: 0;
+            margin: 0;
+        }
+        .container {
+            width: 800px;
+            height: 1200px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #A3001B 0%, #8B0015 100%);
+            color: white;
+            padding: 60px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .title {
+            font-size: 72px;
+            font-weight: bold;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin: 40px 0;
+        }
+        .subtitle {
+            font-size: 36px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        .date {
+            font-size: 48px;
+            text-align: center;
+            font-weight: bold;
+            margin: 40px 0;
+        }
+        .venue {
+            font-size: 32px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        .details {
+            font-size: 24px;
+            text-align: center;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title" data-field="event-title">EVENT TITLE</h1>
+        <p class="subtitle" data-field="event-subtitle">Event Subtitle</p>
+        <p class="date" data-field="event-date">Tanggal Event</p>
+        <p class="venue" data-field="event-venue">Tempat Event</p>
+        <p class="details" data-field="event-details">Detail Event</p>
+    </div>
+</body>
+</html>
+

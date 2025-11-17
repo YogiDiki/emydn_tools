@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Impact', sans-serif;
+            background: #000;
+            padding: 30px;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+        }
+        .header {
+            text-align: center;
+            background: #A3001B;
+            color: white;
+            padding: 40px;
+            margin: -50px -50px 40px -50px;
+        }
+        .event-title {
+            font-size: 56px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .event-subtitle {
+            font-size: 28px;
+            opacity: 0.9;
+        }
+        .content-section {
+            margin: 40px 0;
+        }
+        .content-title {
+            font-size: 32px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .content-text {
+            font-size: 20px;
+            color: #333;
+            line-height: 1.8;
+            margin: 15px 0;
+        }
+        .event-details {
+            background: #f5f5f5;
+            padding: 30px;
+            margin: 30px 0;
+            border-left: 5px solid #A3001B;
+        }
+        .detail-item {
+            font-size: 18px;
+            color: #333;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="event-title" data-field="event-title">EVENT TITLE</h1>
+            <p class="event-subtitle" data-field="event-subtitle">Event Subtitle</p>
+        </div>
+        <div class="content-section">
+            <h2 class="content-title" data-field="content-title">Tentang Event</h2>
+            <p class="content-text" data-field="content-description">Deskripsi event</p>
+        </div>
+        <div class="event-details">
+            <p class="detail-item" data-field="event-date">Tanggal: DD/MM/YYYY</p>
+            <p class="detail-item" data-field="event-time">Waktu: HH:MM</p>
+            <p class="detail-item" data-field="event-venue">Tempat: Venue</p>
+            <p class="detail-item" data-field="event-contact">Kontak: 08123456789</p>
+        </div>
+    </div>
+</body>
+</html>
+

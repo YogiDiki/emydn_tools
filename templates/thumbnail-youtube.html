@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #000;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            width: 1280px;
+            height: 720px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .background-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, #A3001B 0%, transparent 70%);
+            opacity: 0.4;
+        }
+        .content {
+            position: relative;
+            z-index: 2;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px;
+            text-align: center;
+            color: white;
+        }
+        .thumbnail-title {
+            font-size: 72px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-shadow: 4px 4px 8px rgba(0,0,0,0.5);
+            line-height: 1.2;
+        }
+        .thumbnail-subtitle {
+            font-size: 36px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        .channel-name {
+            position: absolute;
+            bottom: 40px;
+            left: 40px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .play-button {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: rgba(163, 0, 27, 0.8);
+            border: 5px solid white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 3;
+        }
+        .play-icon {
+            width: 0;
+            height: 0;
+            border-left: 40px solid white;
+            border-top: 25px solid transparent;
+            border-bottom: 25px solid transparent;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="background-overlay"></div>
+        <div class="play-button">
+            <div class="play-icon"></div>
+        </div>
+        <div class="content">
+            <h1 class="thumbnail-title" data-field="video-title">VIDEO TITLE</h1>
+            <p class="thumbnail-subtitle" data-field="video-subtitle">Video Subtitle</p>
+        </div>
+        <div class="channel-name" data-field="channel-name">Channel Name</div>
+    </div>
+</body>
+</html>
+

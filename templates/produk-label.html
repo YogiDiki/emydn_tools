@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f5f5f5;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border: 2px solid #A3001B;
+        }
+        .product-name {
+            font-size: 32px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .product-code {
+            font-size: 14px;
+            color: #999;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .product-info {
+            margin: 20px 0;
+        }
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .info-label {
+            font-weight: bold;
+            color: #666;
+        }
+        .info-value {
+            color: #333;
+        }
+        .barcode-area {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+        .barcode {
+            font-family: 'Courier New', monospace;
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+        .price {
+            font-size: 36px;
+            color: #A3001B;
+            font-weight: bold;
+            text-align: center;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="product-name" data-field="product-name">Nama Produk</h1>
+        <p class="product-code" data-field="product-code">Kode: PRODUCT-001</p>
+        <div class="product-info">
+            <div class="info-row">
+                <span class="info-label">Berat:</span>
+                <span class="info-value" data-field="weight">500g</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Kadaluarsa:</span>
+                <span class="info-value" data-field="expiry">DD/MM/YYYY</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Produsen:</span>
+                <span class="info-value" data-field="manufacturer">Nama Produsen</span>
+            </div>
+        </div>
+        <div class="price" data-field="price">Rp 0</div>
+        <div class="barcode-area">
+            <div class="barcode" data-field="barcode">1234567890123</div>
+        </div>
+    </div>
+</body>
+</html>
+

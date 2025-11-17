@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #1a1a1a;
+            padding: 30px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1200px;
+            height: 675px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-sizing: border-box;
+            display: flex;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+        }
+        .left {
+            flex: 1;
+            padding-right: 40px;
+        }
+        .right {
+            flex: 1;
+            padding-left: 40px;
+            border-left: 3px solid #A3001B;
+        }
+        .portfolio-title {
+            font-size: 56px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+        .portfolio-subtitle {
+            font-size: 24px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        .project-name {
+            font-size: 36px;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .project-description {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.8;
+            margin: 25px 0;
+        }
+        .project-details {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.6;
+        }
+        .tech-stack {
+            margin-top: 30px;
+            font-size: 16px;
+            color: #A3001B;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <h1 class="portfolio-title" data-field="portfolio-title">PORTFOLIO</h1>
+            <p class="portfolio-subtitle" data-field="portfolio-subtitle">Portfolio Subtitle</p>
+        </div>
+        <div class="right">
+            <h2 class="project-name" data-field="project-name">Project Name</h2>
+            <p class="project-description" data-field="project-description">Deskripsi project portfolio</p>
+            <div class="project-details">
+                <p data-field="project-role">Role: Developer</p>
+                <p data-field="project-year">Year: 2024</p>
+            </div>
+            <p class="tech-stack" data-field="tech-stack">Tech Stack: React, Node.js</p>
+        </div>
+    </div>
+</body>
+</html>
+

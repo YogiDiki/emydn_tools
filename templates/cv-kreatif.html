@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Helvetica', sans-serif;
+            background: #e8e8e8;
+            padding: 30px;
+            margin: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            display: flex;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        .sidebar {
+            width: 250px;
+            background: #A3001B;
+            color: white;
+            padding: 40px 30px;
+        }
+        .main {
+            flex: 1;
+            padding: 40px;
+        }
+        .name {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .title {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        .sidebar-section {
+            margin: 30px 0;
+        }
+        .sidebar-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .sidebar-content {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        .main-section {
+            margin: 30px 0;
+        }
+        .main-title {
+            font-size: 24px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .main-content {
+            font-size: 16px;
+            color: #333;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h1 class="name" data-field="full-name">Nama Lengkap</h1>
+            <p class="title" data-field="job-title">Job Title</p>
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Kontak</h3>
+                <p class="sidebar-content" data-field="email">Email</p>
+                <p class="sidebar-content" data-field="phone">Phone</p>
+                <p class="sidebar-content" data-field="address">Address</p>
+            </div>
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Keahlian</h3>
+                <p class="sidebar-content" data-field="skills">Skills</p>
+            </div>
+        </div>
+        <div class="main">
+            <div class="main-section">
+                <h2 class="main-title">Profil</h2>
+                <p class="main-content" data-field="profile">Profil profesional</p>
+            </div>
+            <div class="main-section">
+                <h2 class="main-title">Pengalaman</h2>
+                <p class="main-content" data-field="experience">Pengalaman kerja</p>
+            </div>
+            <div class="main-section">
+                <h2 class="main-title">Pendidikan</h2>
+                <p class="main-content" data-field="education">Riwayat pendidikan</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

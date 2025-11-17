@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #1a1a1a;
+            padding: 30px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1200px;
+            height: 675px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+        }
+        .header {
+            border-bottom: 4px solid #A3001B;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+        .proposal-title {
+            font-size: 48px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .proposal-subtitle {
+            font-size: 20px;
+            color: #666;
+        }
+        .content {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .section {
+            margin: 20px 0;
+        }
+        .section-title {
+            font-size: 24px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .section-content {
+            font-size: 18px;
+            color: #333;
+            line-height: 1.8;
+        }
+        .highlight-box {
+            background: #f9f9f9;
+            border-left: 5px solid #A3001B;
+            padding: 20px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="proposal-title" data-field="proposal-title">BUSINESS PROPOSAL</h1>
+            <p class="proposal-subtitle" data-field="proposal-subtitle">Proposal Subtitle</p>
+        </div>
+        <div class="content">
+            <div>
+                <div class="section">
+                    <h2 class="section-title">Executive Summary</h2>
+                    <p class="section-content" data-field="executive-summary">Executive summary</p>
+                </div>
+                <div class="section">
+                    <h2 class="section-title">Market Analysis</h2>
+                    <p class="section-content" data-field="market-analysis">Market analysis</p>
+                </div>
+            </div>
+            <div>
+                <div class="highlight-box">
+                    <h2 class="section-title">Financial Plan</h2>
+                    <p class="section-content" data-field="financial-plan">Financial plan</p>
+                </div>
+                <div class="section">
+                    <h2 class="section-title">Timeline</h2>
+                    <p class="section-content" data-field="timeline">Project timeline</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

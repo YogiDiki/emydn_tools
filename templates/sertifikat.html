@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            background: #f5f5f5;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 80px;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+            border: 10px solid #A3001B;
+            text-align: center;
+        }
+        .header {
+            font-size: 48px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+        .certificate-text {
+            font-size: 24px;
+            color: #333;
+            margin: 30px 0;
+            line-height: 1.8;
+        }
+        .name {
+            font-size: 42px;
+            color: #A3001B;
+            font-weight: bold;
+            margin: 40px 0;
+            border-bottom: 2px solid #A3001B;
+            padding-bottom: 20px;
+            display: inline-block;
+        }
+        .description {
+            font-size: 20px;
+            color: #666;
+            margin: 30px 0;
+        }
+        .date {
+            font-size: 18px;
+            color: #888;
+            margin-top: 60px;
+        }
+        .signature {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 80px;
+        }
+        .signature-box {
+            text-align: center;
+        }
+        .signature-line {
+            border-top: 2px solid #333;
+            width: 200px;
+            margin: 60px auto 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="header" data-field="certificate-title">SERTIFIKAT</h1>
+        <p class="certificate-text" data-field="certificate-text">Dengan ini menyatakan bahwa</p>
+        <div class="name" data-field="recipient-name">Nama Penerima</div>
+        <p class="description" data-field="certificate-description">Deskripsi Sertifikat</p>
+        <p class="date" data-field="certificate-date">Tanggal</p>
+        <div class="signature">
+            <div class="signature-box">
+                <div class="signature-line"></div>
+                <p data-field="signer-1">Penandatangan 1</p>
+            </div>
+            <div class="signature-box">
+                <div class="signature-line"></div>
+                <p data-field="signer-2">Penandatangan 2</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

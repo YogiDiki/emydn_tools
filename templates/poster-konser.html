@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #000;
+            padding: 0;
+            margin: 0;
+        }
+        .container {
+            width: 800px;
+            height: 1200px;
+            margin: 0 auto;
+            background: #1a1a1a;
+            color: white;
+            padding: 80px;
+            box-sizing: border-box;
+            position: relative;
+            overflow: hidden;
+        }
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, #A3001B 0%, transparent 70%);
+            opacity: 0.3;
+        }
+        .content {
+            position: relative;
+            z-index: 1;
+        }
+        .artist {
+            font-size: 64px;
+            font-weight: bold;
+            text-align: center;
+            color: #A3001B;
+            margin: 60px 0;
+            text-transform: uppercase;
+        }
+        .title {
+            font-size: 48px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .date {
+            font-size: 36px;
+            text-align: center;
+            margin: 50px 0;
+        }
+        .venue {
+            font-size: 28px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        .ticket {
+            text-align: center;
+            margin-top: 80px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <h1 class="artist" data-field="artist-name">ARTIST NAME</h1>
+            <p class="title" data-field="concert-title">Concert Title</p>
+            <p class="date" data-field="concert-date">Tanggal Konser</p>
+            <p class="venue" data-field="concert-venue">Venue</p>
+            <p class="ticket" data-field="ticket-info">Info Tiket</p>
+        </div>
+    </div>
+</body>
+</html>
+

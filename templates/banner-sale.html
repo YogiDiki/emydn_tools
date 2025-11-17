@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Impact', sans-serif;
+            background: #000;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            width: 1200px;
+            height: 400px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 0;
+            box-sizing: border-box;
+            position: relative;
+            overflow: hidden;
+        }
+        .red-bg {
+            width: 50%;
+            height: 100%;
+            background: #A3001B;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+        .content {
+            position: relative;
+            z-index: 1;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            padding: 0 80px;
+        }
+        .sale-text {
+            font-size: 120px;
+            color: white;
+            font-weight: bold;
+            margin-right: 40px;
+        }
+        .info {
+            flex: 1;
+        }
+        .title {
+            font-size: 48px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .subtitle {
+            font-size: 24px;
+            color: #333;
+        }
+        .date {
+            font-size: 20px;
+            color: #666;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="red-bg"></div>
+        <div class="content">
+            <div class="sale-text" data-field="sale-text">SALE</div>
+            <div class="info">
+                <h1 class="title" data-field="sale-title">SALE TITLE</h1>
+                <p class="subtitle" data-field="sale-subtitle">Subtitle Sale</p>
+                <p class="date" data-field="sale-date">Tanggal Sale</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f0f0f0;
+            padding: 30px;
+            margin: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            display: flex;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        .image-panel {
+            width: 50%;
+            background: linear-gradient(135deg, #A3001B 0%, #8B0015 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 48px;
+        }
+        .content-panel {
+            width: 50%;
+            padding: 60px 40px;
+            box-sizing: border-box;
+        }
+        .product-title {
+            font-size: 36px;
+            color: #A3001B;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .product-subtitle {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .product-features {
+            margin: 30px 0;
+        }
+        .feature-item {
+            font-size: 16px;
+            color: #333;
+            margin: 15px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        .feature-item::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #A3001B;
+            font-weight: bold;
+        }
+        .product-price {
+            font-size: 42px;
+            color: #A3001B;
+            font-weight: bold;
+            margin: 30px 0;
+        }
+        .cta-button {
+            background: #A3001B;
+            color: white;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="image-panel" data-field="product-image">PRODUCT IMAGE</div>
+        <div class="content-panel">
+            <h1 class="product-title" data-field="product-name">Product Name</h1>
+            <p class="product-subtitle" data-field="product-subtitle">Product Subtitle</p>
+            <div class="product-features">
+                <p class="feature-item" data-field="feature-1">Feature 1</p>
+                <p class="feature-item" data-field="feature-2">Feature 2</p>
+                <p class="feature-item" data-field="feature-3">Feature 3</p>
+            </div>
+            <div class="product-price" data-field="product-price">Rp 0</div>
+            <div class="cta-button" data-field="cta-text">BELI SEKARANG</div>
+        </div>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,22 @@
+{
+  "name": "emydn-tools",
+  "version": "1.0.0",
+  "description": "Template Design Generator Platform",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./css/tailwind.css -o ./css/output.css --watch",
+    "build": "npx tailwindcss -i ./css/tailwind.css -o ./css/output.css --minify"
+  },
+  "keywords": [
+    "template",
+    "design",
+    "generator",
+    "firebase"
+  ],
+  "author": "Emydn Group",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
+

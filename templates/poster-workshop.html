@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Helvetica', sans-serif;
+            background: #000;
+            padding: 0;
+            margin: 0;
+        }
+        .container {
+            width: 800px;
+            height: 1200px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: white;
+            padding: 80px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .header {
+            text-align: center;
+        }
+        .workshop-title {
+            font-size: 64px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #A3001B;
+        }
+        .workshop-subtitle {
+            font-size: 32px;
+            margin-bottom: 50px;
+            opacity: 0.9;
+        }
+        .details {
+            font-size: 24px;
+            line-height: 1.8;
+            margin: 30px 0;
+        }
+        .date {
+            font-size: 36px;
+            text-align: center;
+            margin: 40px 0;
+            font-weight: bold;
+        }
+        .footer {
+            text-align: center;
+            font-size: 20px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="workshop-title" data-field="workshop-title">WORKSHOP TITLE</h1>
+            <p class="workshop-subtitle" data-field="workshop-subtitle">Workshop Subtitle</p>
+        </div>
+        <div class="details">
+            <p data-field="workshop-description">Deskripsi workshop</p>
+            <p data-field="workshop-instructor">Instruktur: Nama Instruktur</p>
+            <p data-field="workshop-venue">Tempat: Venue</p>
+        </div>
+        <p class="date" data-field="workshop-date">Tanggal Workshop</p>
+        <p class="footer" data-field="workshop-footer">Info Pendaftaran</p>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Helvetica', sans-serif;
+            background: #f5f5f5;
+            padding: 40px;
+            margin: 0;
+        }
+        .container {
+            max-width: 400px;
+            height: 250px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #A3001B 0%, #8B0015 100%);
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .top-section {
+            flex: 1;
+        }
+        .name {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .title {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 25px;
+        }
+        .bottom-section {
+            border-top: 1px solid rgba(255,255,255,0.3);
+            padding-top: 20px;
+        }
+        .contact {
+            font-size: 14px;
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-section">
+            <h1 class="name" data-field="full-name">Nama Lengkap</h1>
+            <p class="title" data-field="job-title">Job Title</p>
+        </div>
+        <div class="bottom-section">
+            <div class="contact">
+                <p data-field="email">Email</p>
+                <p data-field="phone">Phone</p>
+                <p data-field="website">Website</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
